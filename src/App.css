@@ -1,0 +1,22 @@
+.App {
+  text-align: center;
+}
+.towers{
+  display: flex;
+  justify-content: space-evenly;
+  flex-direction: row;
+}
+.tower {
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  background-color: gray;
+  display: flex;
+  margin: 10px;
+  height: 150px;
+  width: 10px;
+}
+.block {
+  border: 1px solid black;
+  background-color: #00AA00;
+}
